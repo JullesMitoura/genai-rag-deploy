@@ -13,16 +13,16 @@ pip install -r requirements.txt
 
 ## Rodar
 
-Com o back-end já em execução em `http://localhost:8000`:
+Por padrão consome o back-end deployado em `https://rag-bot-fiap.azurewebsites.net`:
 
 ```bash
 streamlit run src/app.py
 ```
 
-Para apontar para outra URL do back-end:
+Para apontar para outra URL (ex: back-end local):
 
 ```bash
-BACKEND_URL=http://meu-host:8000 streamlit run src/app.py
+BACKEND_URL=http://localhost:8000 streamlit run src/app.py
 ```
 
 ## Estrutura

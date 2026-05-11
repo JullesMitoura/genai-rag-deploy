@@ -2,7 +2,7 @@ import os
 
 import requests
 
-BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:8000")
+BACKEND_URL = os.getenv("BACKEND_URL", "https://rag-bot-fiap.azurewebsites.net")
 DEFAULT_TIMEOUT = 30
 COLLECTIONS_TIMEOUT = 90
 UPLOAD_TIMEOUT = 300

@@ -11,7 +11,7 @@ import urllib.request
 import urllib.error
 import json
 
-DEFAULT_BASE_URL = "https://rag-bot-fiap-e9efefcfdtb2ebha.canadacentral-01.azurewebsites.net"
+DEFAULT_BASE_URL = "https://rag-bot-fiap.azurewebsites.net"
 TIMEOUT = 30
 
 
